@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India’s #1 Rental Platform | Rent PS5, Laptops & More in Mumbai</title>
+    <meta name="description"
+        content="Rent PS5, gaming PCs, laptops, cameras, VR, projectors, EVs & more in mumbai. Zero Deposit. 2-Hour Delivery. India’s #1 Trusted Rental Platform.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background Glow Effects -->
+    <div class="fixed-glow-background">
+        <div class="glow glow-primary"></div>
+        <div class="glow glow-secondary"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="logo">
+                <span class="logo-text">Rentkar</span>
+                <span class="logo-dot">.</span>
+            </a>
+
+            <div class="nav-actions">
+                <button class="nav-btn btn-outline" id="location-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Mumbai</span>
+                </button>
+                <button class="nav-btn hidden-mobile" id="search-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <div class="auth-group hidden-mobile">
+                    <button class="btn btn-ghost" id="nav-login-btn">Sign In</button>
+                    <button class="btn btn-primary" id="nav-signup-btn">Sign Up</button>
+                </div>
+                <button class="nav-btn" id="cart-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="menu-toggle md-hidden" id="menu-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge fade-in-up">
+                    <span class="badge-icon">✨</span>
+                    <span>India's #1 Trusted Rental Platform</span>
+                </div>
+                <h1 class="hero-title fade-in-up" style="animation-delay: 0.1s;">
+                    Experience More, <br>
+                    <span class="text-gradient-primary">Own Less.</span>
+                </h1>
+                <p class="hero-subtitle fade-in-up" style="animation-delay: 0.2s;">
+                    Rent PS5, Laptops, Cameras, EVs & more. Zero Deposit. Instant 2-Hour Delivery. Quality Assured.
+                </p>
+                <div class="hero-actions fade-in-up" style="animation-delay: 0.3s;">
+                    <button class="btn btn-primary btn-large">Explore Catalog</button>
+                    <button class="btn btn-glass btn-large">How It Works</button>
+                </div>
+            </div>
+
+            <!-- Bento Grid Categories -->
+            <div class="bento-grid fade-in-up" style="animation-delay: 0.4s;">
+                <a href="#gaming" class="bento-card bento-large glass-panel interactive">
+                    <div class="bento-overlay"></div>
+                    <img src="assets/ps5_console_1772165786695.png" alt="Gaming Consoles" class="bento-img">
+                    <div class="bento-info">
+                        <h3>Gaming Consoles</h3>
+                        <p>PS5, Xbox, VR & Setup</p>
+                        <span class="price-tag">From ₹499/day</span>
+                    </div>
+                </a>
+
+                <a href="#laptops" class="bento-card glass-panel interactive">
+                    <div class="bento-overlay"></div>
+                    <img src="assets/macbook_pro_1772165804065.png" alt="Laptops & MacBooks"
+                        class="bento-img bento-img-cover">
+                    <div class="bento-info">
+                        <h3>MacBooks <br>& PCs</h3>
+                    </div>
+                </a>
+
+                <a href="#cameras" class="bento-card glass-panel interactive">
+                    <div class="bento-overlay"></div>
+                    <img src="assets/dslr_camera_1772165823411.png" alt="Cameras & Lenses"
+                        class="bento-img bento-img-cover">
+                    <div class="bento-info">
+                        <h3>Cameras <br>& Lenses</h3>
+                    </div>
+                </a>
+
+                <a href="#evs" class="bento-card bento-wide glass-panel interactive">
+                    <div class="bento-overlay"></div>
+                    <img src="assets/electric_scooter_1772165838076.png" alt="Electric Vehicles" class="bento-img">
+                    <div class="bento-info right-align">
+                        <h3>Electric Vehicles</h3>
+                        <p>Smart Urban Commute</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Trust Indicators Features -->
+        <section class="features-section fade-in-up" style="animation-delay: 0.5s;">
+            <div class="features-grid">
+                <div class="feature-card glass-panel">
+                    <div class="feature-icon">🛡️</div>
+                    <div class="feature-text">
+                        <h4>Zero Deposit</h4>
+                        <p>Starting out is tough. Rent freely, no friction.</p>
+                    </div>
+                </div>
+                <div class="feature-card glass-panel">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-text">
+                        <h4>Instant Deliveries</h4>
+                        <p>Get your gear delivered anywhere in 2–4 hours.</p>
+                    </div>
+                </div>
+                <div class="feature-card glass-panel">
+                    <div class="feature-icon">🔎</div>
+                    <div class="feature-text">
+                        <h4>7-Point Inspection</h4>
+                        <p>Cleaned, tested, packed, and double-checked.</p>
+                    </div>
+                </div>
+                <div class="feature-card glass-panel">
+                    <div class="feature-icon">💬</div>
+                    <div class="feature-text">
+                        <h4>Prompt Support</h4>
+                        <p>Real people, fast replies, no bots.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Products Section -->
+        <section class="products-section fade-in-up" style="animation-delay: 0.6s;">
+            <div class="section-header">
+                <h2 class="section-title">Trending Now</h2>
+                <a href="#" class="view-all text-gradient-primary">View All &rarr;</a>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card glass-panel">
+                    <div class="product-img-wrapper">
+                        <img src="assets/ps5_console_1772165786695.png" alt="PS5 Console" class="product-img">
+                        <div class="product-badge">Best Seller</div>
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Sony PlayStation 5 Disc Edition</h4>
+                        <div class="product-price">
+                            <span class="price">₹499</span><span class="price-period">/day</span>
+                        </div>
+                        <button class="btn btn-outline btn-full">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card glass-panel">
+                    <div class="product-img-wrapper">
+                        <img src="assets/macbook_pro_1772165804065.png" alt="MacBook Pro" class="product-img">
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Apple MacBook Pro 16" M2 Max</h4>
+                        <div class="product-price">
+                            <span class="price">₹1,299</span><span class="price-period">/day</span>
+                        </div>
+                        <button class="btn btn-outline btn-full">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card glass-panel">
+                    <div class="product-img-wrapper">
+                        <img src="assets/dslr_camera_1772165823411.png" alt="DSLR Camera" class="product-img">
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Sony A7 IV Mirrorless Camera</h4>
+                        <div class="product-price">
+                            <span class="price">₹899</span><span class="price-period">/day</span>
+                        </div>
+                        <button class="btn btn-outline btn-full">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card glass-panel">
+                    <div class="product-img-wrapper">
+                        <img src="assets/electric_scooter_1772165838076.png" alt="EV Scooter" class="product-img">
+                    </div>
+                    <div class="product-details">
+                        <h4 class="product-name">Ather 450X Electric Scooter</h4>
+                        <div class="product-price">
+                            <span class="price">₹499</span><span class="price-period">/day</span>
+                        </div>
+                        <button class="btn btn-outline btn-full">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works fade-in-up">
+            <div class="section-header center">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Rent your favorite gear in 3 simple steps.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">1</div>
+                    <h4>Select Your Gear</h4>
+                    <p>Browse our extensive catalog and pick the duration.</p>
+                </div>
+                <div class="step-arrow md-hidden-arrow">⟶</div>
+                <div class="step-card">
+                    <div class="step-num">2</div>
+                    <h4>Quick KYC</h4>
+                    <p>Instant digital verification with zero paper work.</p>
+                </div>
+                <div class="step-arrow md-hidden-arrow">⟶</div>
+                <div class="step-card">
+                    <div class="step-num">3</div>
+                    <h4>Express Delivery</h4>
+                    <p>Get gear delivered to your doorstep in 2 hours.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials fade-in-up">
+            <div class="section-header">
+                <h2 class="section-title">Wall of Love</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="review-card glass-panel">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Rented a PS5 for the weekend. The delivery was lightning fast and the
+                        console was in pristine condition. Zero complaints!"</p>
+                    <div class="reviewer">
+                        <div class="avatar">R</div>
+                        <div>
+                            <h5>Rahul S.</h5>
+                            <span>Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Needed a MacBook Pro for a freelance project. The process was completely
+                        seamless with 0 deposit. Highly recommended!"</p>
+                    <div class="reviewer">
+                        <div class="avatar">A</div>
+                        <div>
+                            <h5>Anjali M.</h5>
+                            <span>Navi Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"The camera gear was immaculate. The 7-point inspection thing is real. I
+                        captured my cousin's wedding beautifully."</p>
+                    <div class="reviewer">
+                        <div class="avatar">K</div>
+                        <div>
+                            <h5>Karan D.</h5>
+                            <span>Thane</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section fade-in-up">
+            <div class="section-header center">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is there really zero security deposit?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We trust our customers. Once your digital KYC is approved, you can rent any gear without
+                            paying a hefty security deposit upfront.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How fast is the delivery?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We pride ourselves on our express delivery. You will receive your rented gear within 2-4
+                            hours anywhere in Mumbai.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What happens if the product gets damaged?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Minor wear and tear is on us! For significant damages, you are liable for the repair cost. We
+                            highly recommend our Rentkar Protect plan for damage coverage.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <a href="/" class="logo">
+                        <span class="logo-text">Rentkar</span><span class="logo-dot">.</span>
+                    </a>
+                    <p class="footer-desc">India’s #1 trusted platform to rent premium gear. Zero deposit, 2-hour
+                        delivery, and hassle-free returns.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Gaming Consoles</a></li>
+                        <li><a href="#">Laptops & MacBooks</a></li>
+                        <li><a href="#">Cameras & Lenses</a></li>
+                        <li><a href="#">Electric Vehicles</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">How it Works</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rentkar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Authentication Modal Overlay -->
+    <div class="auth-modal-overlay" id="auth-modal">
+        <div class="auth-modal-glass">
+            <button class="auth-close-btn" id="auth-close">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <div class="auth-container">
+                <!-- Branding -->
+                <div class="auth-brand">
+                    <span class="logo-text">Rentkar</span><span class="logo-dot">.</span>
+                </div>
+
+                <!-- Tabs -->
+                <div class="auth-tabs">
+                    <button class="auth-tab active" id="tab-login">Login</button>
+                    <button class="auth-tab" id="tab-signup">Sign Up</button>
+                </div>
+
+                <!-- Forms Container -->
+                <div class="auth-forms-wrapper">
+
+                    <!-- Login Form -->
+                    <form class="auth-form active" id="form-login">
+                        <div class="form-group">
+                            <label for="login-email">Email Address</label>
+                            <input type="email" id="login-email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" placeholder="••••••••" required>
+                        </div>
+                        <div class="form-options">
+                            <label class="remember-me">
+                                <input type="checkbox"> Remember me
+                            </label>
+                            <a href="#" class="forgot-password text-gradient-primary">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full auth-submit">Sign In</button>
+
+                        <div class="auth-divider"><span>or continue with</span></div>
+                        <button type="button" class="btn btn-outline btn-full social-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                                    fill="#4285F4" />
+                                <path
+                                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                                    fill="#34A853" />
+                                <path
+                                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+                                    fill="#FBBC05" />
+                                <path
+                                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                                    fill="#EA4335" />
+                            </svg>
+                            Google
+                        </button>
+                    </form>
+
+                    <!-- Sign Up Form -->
+                    <form class="auth-form" id="form-signup">
+                        <div class="form-group">
+                            <label for="signup-name">Full Name</label>
+                            <input type="text" id="signup-name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-email">Email Address</label>
+                            <input type="email" id="signup-email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-password">Password</label>
+                            <input type="password" id="signup-password" placeholder="Create a strong password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full auth-submit">Create Account</button>
+                        <p class="terms-text">By signing up, you agree to our <a href="#">Terms</a> & <a
+                                href="#">Privacy Policy</a>.</p>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar Drawer -->
+    <div class="overlay-backdrop" id="cart-backdrop"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart (<span>1</span>)</h3>
+            <button class="cart-close" id="cart-close">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <div class="cart-items">
+            <!-- Dummy Cart Item -->
+            <div class="cart-item">
+                <div class="cart-item-img">
+                    <img src="assets/ps5_console_1772165786695.png" alt="PS5 Console">
+                </div>
+                <div class="cart-item-details">
+                    <h4>Sony PlayStation 5 Disc Edition</h4>
+                    <span class="cart-item-duration">3 Days Rental</span>
+                    <div class="cart-item-price-row">
+                        <span class="cart-price">₹1,497</span>
+                        <div class="cart-qty-ctrl">
+                            <button>-</button>
+                            <span>1</span>
+                            <button>+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-totals">
+                <div class="total-row"><span>Subtotal</span><span>₹1,497</span></div>
+                <div class="total-row"><span>Security Deposit</span><span class="text-secondary">₹0 (Waived)</span>
+                </div>
+                <div class="total-row grand-total"><span>Total Payable</span><span>₹1,497</span></div>
+            </div>
+            <button class="btn btn-primary btn-full checkout-btn">Proceed to KYC</button>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <button class="search-close" id="search-close">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <div class="search-container">
+            <h2 class="search-title">What gear do you need?</h2>
+            <div class="search-input-wrapper">
+                <svg class="search-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" class="search-input" placeholder="e.g. PlayStation 5, DSLR Camera, MacBook Pro"
+                    id="search-input" autocomplete="off">
+            </div>
+            <div class="search-suggestions">
+                <span class="suggestion-tag">MacBook Pro M2</span>
+                <span class="suggestion-tag">PS5 Console</span>
+                <span class="suggestion-tag">Sony A7IV</span>
+                <span class="suggestion-tag">Ather 450X</span>
+                <span class="suggestion-tag">GoPro Hero 11</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Quick View Modal -->
+    <div class="quickview-overlay" id="quickview-modal">
+        <div class="quickview-glass">
+            <button class="quickview-close" id="quickview-close">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="quickview-content">
+                <div class="quickview-img-box">
+                    <img id="qv-img" src="assets/ps5_console_1772165786695.png" alt="Product Image">
+                </div>
+                <div class="quickview-details">
+                    <span class="qv-badge">Available Now</span>
+                    <h2 class="qv-title" id="qv-title">Sony PlayStation 5 Disc Edition</h2>
+                    <p class="qv-desc">Experience lightning-fast loading with an ultra-high speed SSD, deeper immersion
+                        with support for haptic feedback, adaptive triggers, and 3D Audio, and an all-new generation of
+                        incredible PlayStation games.</p>
+                    <div class="qv-price-box">
+                        <div class="qv-price">
+                            <span class="amount" id="qv-price">₹499</span>
+                            <span class="period">/day</span>
+                        </div>
+                        <p class="deposit-text">Zero Security Deposit on KYC approval</p>
+                    </div>
+
+                    <!-- Booking Engine Start -->
+                    <div class="qv-booking-engine">
+                        <!-- Dates -->
+                        <div class="booking-section">
+                            <h4>Select Dates:</h4>
+                            <div class="date-picker-group">
+                                <div class="date-input">
+                                    <label>Start/Delivery</label>
+                                    <input type="date" id="qv-start-date">
+                                </div>
+                                <div class="date-input">
+                                    <label>End/Return</label>
+                                    <input type="date" id="qv-end-date">
+                                </div>
+                            </div>
+                            <span class="duration-label" id="qv-duration-label">0 Days Selected</span>
+                        </div>
+
+                        <!-- Protection Plans -->
+                        <div class="booking-section">
+                            <h4>Add Protection Plan:</h4>
+                            <div class="plan-cards">
+                                <label class="plan-card">
+                                    <input type="radio" name="protection_plan" value="0" checked>
+                                    <div class="plan-card-content">
+                                        <div class="plan-header">
+                                            <span class="plan-title">Basic (Default)</span>
+                                            <span class="plan-price">+₹0/day</span>
+                                        </div>
+                                        <p>You pay 100% of any accidental damage repair costs.</p>
+                                    </div>
+                                </label>
+                                <label class="plan-card premium">
+                                    <input type="radio" name="protection_plan" value="99">
+                                    <div class="plan-card-content">
+                                        <div class="plan-badge">Recommended</div>
+                                        <div class="plan-header">
+                                            <span class="plan-title">Rentkar Protect</span>
+                                            <span class="plan-price">+₹99/day</span>
+                                        </div>
+                                        <p>Covers 90% of accidental damage repair costs.</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Discount -->
+                        <div class="booking-section">
+                            <h4>Discount / Promo Code:</h4>
+                            <div class="promo-input-group">
+                                <input type="text" id="qv-promo-code" placeholder="Enter code (e.g. RENT10)">
+                                <button type="button" class="btn btn-outline" id="qv-apply-promo">Apply</button>
+                            </div>
+                            <span class="promo-msg" id="qv-promo-msg"></span>
+                        </div>
+                    </div>
+                    <!-- Booking Engine End -->
+
+                    <div class="qv-total-box">
+                        <div class="total-row">
+                            <span>Base Rental (<span id="summary-days">0</span> days)</span>
+                            <span id="summary-base">₹0</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Protection Plan</span>
+                            <span id="summary-protection">₹0</span>
+                        </div>
+                        <div class="total-row discount-row" id="summary-discount-row" style="display:none;">
+                            <span>Discount</span>
+                            <span id="summary-discount">-₹0</span>
+                        </div>
+                        <div class="total-row grand-total">
+                            <span>Total Upfront</span>
+                            <span id="summary-total">₹0</span>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-full qv-add-cart" id="qv-add-cart-btn" disabled>Add to
+                        Cart</button>
+                    <div class="qv-perks">
+                        <span>✓ Doorstep Delivery</span>
+                        <span>✓ 7-Point Inspected</span>
+                        <span>✓ 24/7 Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
